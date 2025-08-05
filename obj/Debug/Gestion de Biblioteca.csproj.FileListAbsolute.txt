@@ -1,0 +1,7 @@
+C:\Users\laira\OneDrive\Documentos\Rocio\Practica Programacion 1\Gestion de Biblioteca\Gestion de Biblioteca\bin\Debug\Gestion de Biblioteca.exe.config
+C:\Users\laira\OneDrive\Documentos\Rocio\Practica Programacion 1\Gestion de Biblioteca\Gestion de Biblioteca\bin\Debug\Gestion de Biblioteca.exe
+C:\Users\laira\OneDrive\Documentos\Rocio\Practica Programacion 1\Gestion de Biblioteca\Gestion de Biblioteca\bin\Debug\Gestion de Biblioteca.pdb
+C:\Users\laira\OneDrive\Documentos\Rocio\Practica Programacion 1\Gestion de Biblioteca\Gestion de Biblioteca\obj\Debug\Gestion de Biblioteca.csproj.AssemblyReference.cache
+C:\Users\laira\OneDrive\Documentos\Rocio\Practica Programacion 1\Gestion de Biblioteca\Gestion de Biblioteca\obj\Debug\Gestion de Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\laira\OneDrive\Documentos\Rocio\Practica Programacion 1\Gestion de Biblioteca\Gestion de Biblioteca\obj\Debug\Gestion de Biblioteca.exe
+C:\Users\laira\OneDrive\Documentos\Rocio\Practica Programacion 1\Gestion de Biblioteca\Gestion de Biblioteca\obj\Debug\Gestion de Biblioteca.pdb
